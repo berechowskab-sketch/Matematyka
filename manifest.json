@@ -1,0 +1,37 @@
+{
+  "name": "Matematyka na maturę",
+  "short_name": "Matura",
+  "description": "Matematyka na maturę podstawową: losowane zadania ze wszystkich działów, podpowiedzi i rozwiązania krok po kroku",
+  "lang": "pl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#f5f7fb",
+  "theme_color": "#1f45c4",
+  "related_applications": [
+    {
+      "platform": "webapp",
+      "url": "https://berechowskab-sketch.github.io/Matematyka/manifest.json"
+    }
+  ],
+  "icons": [
+    {
+      "src": "icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

@@ -23,6 +23,18 @@ Strona: https://berechowskab-sketch.github.io/Matematyka/
 
 Zakres zadań jest zgodny z wymaganiami egzaminacyjnymi obowiązującymi od 2025 r. (np. bez nierówności z wartością bezwzględną, bez twierdzenia sinusów, bez odchylenia standardowego).
 
+## Instalacja na telefonie i komputerze
+
+Uczniom wystarczy wysłać adres strony startowej: https://berechowskab-sketch.github.io/Matematyka/
+
+- **Android**: otwórz adres i dotknij „Zainstaluj aplikację”. Link otwarty z poczty lub komunikatora otwiera się w okienku tamtej aplikacji, gdzie instalacja nie działa — przycisk przenosi wtedy do Chrome i tam trzeba dotknąć go jeszcze raz.
+- **iPhone i iPad (Safari)**: otwórz adres, dotknij „Udostępnij”, a potem „Do ekranu początkowego”.
+- **Komputer (Chrome, Edge)**: otwórz adres i kliknij „Zainstaluj aplikację”.
+
+Po instalacji aplikacja ma własną ikonę, otwiera się w osobnym oknie i działa bez internetu. Postęp zostaje na urządzeniu ucznia.
+
+Pliki instalacji: `manifest.json`, `sw.js`, `instalacja.js` i ikony `*.png`. Lista plików dostępnych offline jest w `sw.js` (`CORE`) — nową stronę lub plik trzeba tam dopisać.
+
 ## Budowa
 
 - `js/silnik.js` – wspólny silnik: losowanie zadań, sprawdzanie odpowiedzi, wykresy, interfejs.
